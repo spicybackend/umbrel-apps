@@ -8,7 +8,7 @@ services:
       APP_PORT: 8855
 
   web:
-    image: ghcr.io/spicybackend/searxng-rama:1.1.3-spicy.1@sha256:4b1ac8526fcac0aeb7025687557aa6417a619a1add0d4c597ec43122a2967bf6
+    image: ghcr.io/spicybackend/searxng-rama:1.1.3-spicy.2@sha256:79cab4d9448f2666066301711d9a8e955e0d5c6243b2e9451104c735cf09e84b
     restart: on-failure
     environment:
       # Theme variant: rama | google-light | google-dark
