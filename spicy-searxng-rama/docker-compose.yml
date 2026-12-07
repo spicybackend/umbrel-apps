@@ -15,3 +15,5 @@ services:
       RAMA_THEME: rama
       # Stable per-app secret so sessions and image-proxy links survive restarts
       SEARXNG_SECRET: ${APP_SEED}
+      # Required by the Wikipedia, Wikidata and OpenStreetMap engines (API usage policy)
+      SEARXNG_CONTACT_URL: https://github.com/spicybackend/searxng-RAMA/issues
