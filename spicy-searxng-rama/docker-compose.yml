@@ -8,11 +8,11 @@ services:
       APP_PORT: 8855
 
   web:
-    image: ghcr.io/spicybackend/searxng-rama:1.1.3-spicy.3@sha256:c5fc020f6f256759512d0d084e004c309b6ccf727ecb1f2bccde0ad8035c157e
+    image: ghcr.io/spicybackend/searxng-rama:1.1.3-spicy.4@sha256:28b2e49108e786990972fef750b13b0c4e278bbc81d4198269a84abe7c7310f8
     restart: on-failure
     environment:
       # Theme variant: rama | google-light | google-dark
-      RAMA_THEME: rama
+      RAMA_THEME: google-dark
       # Stable per-app secret so sessions and image-proxy links survive restarts
       SEARXNG_SECRET: ${APP_SEED}
       # Required by the Wikipedia, Wikidata and OpenStreetMap engines (API usage policy)
